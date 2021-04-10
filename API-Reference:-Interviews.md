@@ -10,7 +10,8 @@ The interview resource represents a full life-cycle of any given interview, for 
    startTime: string; // ISO DateTime string in UTC (on the hour)
    languages: CodingLanguage[] // Represents matched coding languages between the users
    questions: InterviewQuestion[];
-   questionDifficulty: 
+   questionDifficulties: QuestionDifficulty[];
+   questionTypes: QuestionType[];
    code: string;
   
 // TODO: Other requirements for WebRTC, etc.
