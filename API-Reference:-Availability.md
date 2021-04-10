@@ -6,6 +6,7 @@ A user can mark certain time slots (denoted as UTC-standardized ISO strings on t
 
 ```
 interface Availability {
+   id: uuid;
    userId: uuid;
    startTime: string; // ISO DateTime String in UTC
    isMatched: boolean;
