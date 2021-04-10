@@ -28,6 +28,7 @@ interface InterviewAvailability {
 Gets all availabilities for the authenticated user from startTime to endTime inclusive
 - This is authenticated, so no userId is specified in the request
 - Defaults to next 7 days if both query params are not specified
+- We return Availability instead of InterviewAvailability because this is for the calendar
 
 ### GetAvailabilityResponse
 ```
@@ -39,6 +40,7 @@ interface GetAvailabilityResponse {
 ## Set Availability: `PUT /availability`
 Set availabilities for a user in a batched request
 - This is authenticated, so no userId is specified in the request
+- We return Availability instead of InterviewAvailability because this is for the calendar
 
 ### SetAvailabilityRequest
 ```
