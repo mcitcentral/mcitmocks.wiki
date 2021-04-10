@@ -22,13 +22,7 @@ startTime: string // ISO DateTime String in UTC
 ```
 availabilities: [
    { 
-      user: { 
-          name: string,
-          avatarUrl: string,
-          languages: CodingLanguage[],
-          difficulty: ProblemDifficulty[],
-          problemTypes: ProblemType[]
-      }, 
+      user: InterviewUser,
       startTime: string 
    }
 ]
