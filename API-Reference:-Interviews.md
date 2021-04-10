@@ -28,7 +28,9 @@ enum InterviewStatus {
 ## CreateInterview - `POST /interviews`
 ### CreateInterviewRequest
 ```
-availabilityId: uuid;
-secondaryUserId: uuid;
-startTime: string;
+interface CreateInterviewRequest {
+   availabilityId: uuid;
+   secondaryUserId: uuid;
+   startTime: string;
+}
 ```
