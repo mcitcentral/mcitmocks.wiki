@@ -1,14 +1,15 @@
 # Users
 ## Resource
 ```
-id: uuid;
-name: string;
-email: string;
-timeZone: string; // Standard ISO TimeZone string (ie. America/New_York)
-languages: CodingLanguage[];
-problemDifficulties: ProblemDifficulty[];
-problemTypes: ProblemType[];
-
+interface User {
+   id: uuid;
+   name: string;
+   email: string;
+   timeZone: string; // Standard ISO TimeZone string (ie. America/New_York)
+   languages: CodingLanguage[]; 
+   questionDifficulties: QuestionDifficulty[];
+   questionTypes: QuestionType[];
+}
 // TODO: Figure out Spring Security + oAuth data requirements
 ```
 
@@ -18,7 +19,7 @@ problemTypes: ProblemType[];
 Used for updating certain user settings, including timeZone, languages, etc.
 ### UpdateUserRequest 
 ```
-{
+interface UpdateUserRequest {
 
 }
 ```
