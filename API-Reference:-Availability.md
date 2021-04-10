@@ -13,6 +13,16 @@ interface Availability {
 }
 ```
 
+### InterviewAvailability
+This represents a more detailed 
+```
+interface InterviewAvailability {
+   user: InterviewUser,
+   startTime: string    
+}
+```
+
+
 ## Get Availability: `GET /availability?start={startTime}&endTime={endTime}`
 Gets all availabilities for the authenticated user from startTime to endTime inclusive
 - This is authenticated, so no userId is specified in the request
@@ -62,11 +72,6 @@ interface SearchAvailabilityRequest {
 
 ```
 interface SearchAvailabilityResponse {
-   availabilities: [
-      { 
-         user: InterviewUser,
-         startTime: string 
-      }
-   ]
+   interviewAvailabilities: InterviewAvailability[];
 }
 ```
