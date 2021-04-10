@@ -24,6 +24,7 @@ availabilities: [
    { 
       user: { 
           name: string,
+          avatarUrl: string,
           languages: CodingLanguage[],
           difficulty: ProblemDifficulty[],
           problemTypes: ProblemType[]
