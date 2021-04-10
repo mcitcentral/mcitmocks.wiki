@@ -25,7 +25,22 @@ enum InterviewStatus {
 }
 ```
 
-## CreateInterview - `POST /interviews`
+## Get Interviews - `GET /interviews`
+Authenticated request with optional query param for status
+
+### GetInterviewResponse
+```
+interface GetInterviewResponse {
+   interviews: [{
+      user {
+
+      },
+      startTime: string; 
+   }]
+}
+```
+
+## Create Interview - `POST /interviews`
 ### CreateInterviewRequest
 ```
 interface CreateInterviewRequest {
@@ -34,3 +49,4 @@ interface CreateInterviewRequest {
    startTime: string;
 }
 ```
+
