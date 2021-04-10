@@ -44,7 +44,8 @@ interface GetInterviewResponse {
 ```
 
 ## Create Interview - `POST /interviews`
-
+- Authenticated request
+- Returns the same response as `GetInterviewResponse`
 
 ### CreateInterviewRequest
 ```
@@ -64,7 +65,7 @@ interface CreateInterviewResponse {
 
 ## Confirm/Reject Interview Request - `PUT /interview/:interviewId`
 - Authenticated request
-- Returns the same response as GetInterviewResponse
+- Returns the same response as `GetInterviewResponse`
 
 ### ConfirmInterviewRequest
 ```
