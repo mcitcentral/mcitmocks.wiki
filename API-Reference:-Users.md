@@ -15,7 +15,9 @@ interface User {
 
 ## Create User - `POST /users`
 
-## Update User - `PUT /users/:userId`
+## Get User - `GET /users`
+
+## Update User - `PUT /users`
 Used for updating certain user settings, including timeZone, languages, etc.
 ### UpdateUserRequest 
 ```
