@@ -12,8 +12,43 @@ interface Availability {
 }
 ```
 
+## Get Availability: `GET /availability?start={startTime}&endTime={endTime}`
+Gets all availabilities for the authenticated user from startTime to endTime inclusive
+- This is authenticated, so no userId is specified in the request
+- Defaults to next 7 days if both query params are not specified
+
+### GetAvailabilityResponse
+```
+interface GetAvailabilityResponse {
+   availabilities: Availability[];
+}
+```
+
+## Set Availability: `PUT /availability`
+Set availabilities for a user in a batched request
+- This is authenticated, so no userId is specified in the request
+
+### SetAvailabilityRequest
+```
+interface SetAvailabilityRequest {
+   availabilities: {
+      [key: string]: boolean; // ISO DateTime String in UTC
+   }
+}
+```
+
+### SetAvailabilityResponse
+- Identical to GetAvailabilityResponse
+```
+interface SetAvailabilityResponse {
+   availabilities: Availability[];
+}
+```
+
 ## Search Availability: `POST /availability/search`
 Search for availabilities from other users given a certain timeslot (denoted as an ISO DateTime String in UTC)
+- This is an authenticated request. Response should filter out availability of currentUser.
+- Ideally, this response returns availabilities in 'best match' order.
 
 ### SearchAvailabilityRequest
 ```
@@ -23,6 +58,7 @@ interface SearchAvailabilityRequest {
 ```
 
 ### SearchAvailabilityResponse
+
 ```
 interface SearchAvailabilityResponse {
    availabilities: [
@@ -33,14 +69,3 @@ interface SearchAvailabilityResponse {
    ]
 }
 ```
-
-## Set Availability: `PUT /availability`
-
-### SetAvailabilityRequest
-```
-interface SetAvailabilityRequest {
-   availabilities: {[key: string]: boolean }
-}
-```
-
-### SetAvailabilityResponse
