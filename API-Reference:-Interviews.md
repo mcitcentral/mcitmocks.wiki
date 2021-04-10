@@ -3,16 +3,16 @@
 ## Resource
 The interview resource represents a full life-cycle of any given interview, for the initial interview request to after the interview is complete. Each interview has a unique primaryUser, secondaryUser and startTime.
 ```
-   id: uuid;
-   status: InterviewStatus;
-   primaryUserId: uuid; // Represents inviter
-   secondaryUserId: uuid; // Represents invitee
-   startTime: string; // ISO DateTime string in UTC (on the hour)
-   languages: CodingLanguage[] // Represents matched coding languages between the users
-   questions: InterviewQuestion[];
-   questionDifficulties: QuestionDifficulty[];
-   questionTypes: QuestionType[];
-   code: string;
+id: uuid;
+status: InterviewStatus;
+primaryUserId: uuid; // Represents inviter
+secondaryUserId: uuid; // Represents invitee
+startTime: string; // ISO DateTime string in UTC (on the hour)
+languages: CodingLanguage[] // Represents matched coding languages between the users
+questions: InterviewQuestion[];
+questionDifficulties: QuestionDifficulty[];
+questionTypes: QuestionType[];
+code: string;
   
 // TODO: Other requirements for WebRTC, etc.
 ```
