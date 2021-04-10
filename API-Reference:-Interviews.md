@@ -33,7 +33,7 @@ enum InterviewStatus {
 }
 ```
 
-## Get Interviews - `GET /interviews`
+## Get Interviews - `GET /interviews?status={STATUS}`
 Authenticated request with optional query param for status
 
 ### GetInterviewResponse
