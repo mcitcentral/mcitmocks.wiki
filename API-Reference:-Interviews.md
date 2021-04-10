@@ -32,9 +32,7 @@ Authenticated request with optional query param for status
 ```
 interface GetInterviewResponse {
    interviews: [{
-      user {
-
-      },
+      user: InterviewUser,
       startTime: string; 
    }]
 }
