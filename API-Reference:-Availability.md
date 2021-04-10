@@ -61,6 +61,7 @@ interface SetAvailabilityResponse {
 Search for availabilities from other users given a certain timeslot (denoted as an ISO DateTime String in UTC)
 - This is an authenticated request. Response should filter out availability of currentUser.
 - Ideally, this response returns availabilities in 'best match' order.
+- This also only returns items with `isAvailable: true`
 
 ### SearchAvailabilityRequest
 ```
