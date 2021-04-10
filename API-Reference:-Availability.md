@@ -13,13 +13,11 @@ interface Availability {
 }
 ```
 
-### InterviewAvailability
+### AvailabilityWithUser
 This represents a more detailed interface to be used when other users are querying availability, and includes details of the other user.
 ```
-interface InterviewAvailability {
+interface AvailabilityWithUser extends Availability {
    user: InterviewUser;
-   startTime: string;
-   isAvailable: boolean;
 }
 ```
 
@@ -75,6 +73,6 @@ interface SearchAvailabilityRequest {
 
 ```
 interface SearchAvailabilityResponse {
-   interviewAvailabilities: InterviewAvailability[];
+   availabilities: AvailabilityWithUser[];
 }
 ```
