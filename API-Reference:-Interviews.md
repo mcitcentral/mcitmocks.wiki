@@ -48,3 +48,10 @@ interface CreateInterviewRequest {
 }
 ```
 
+## Confirm Interview - `PUT /interview/:interviewId`
+```
+interface ConfirmInterviewRequest {
+   interviewId: uuid;
+}
+```
+
