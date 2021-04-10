@@ -14,11 +14,12 @@ interface Availability {
 ```
 
 ### InterviewAvailability
-This represents a more detailed 
+This represents a more detailed interface to be used when other users are querying availability, and includes details of the other user.
 ```
 interface InterviewAvailability {
-   user: InterviewUser,
-   startTime: string    
+   user: InterviewUser;
+   startTime: string;
+   isAvailable: boolean;
 }
 ```
 
