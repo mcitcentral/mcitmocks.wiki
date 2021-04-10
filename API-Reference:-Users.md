@@ -14,10 +14,19 @@ problemTypes: ProblemType[];
 
 ## Create User - `POST /users`
 
-## Update User - 'PUT /users/:userId`
+## Update User - `PUT /users/:userId`
+Used for updating certain user settings, including timeZone, languages, etc.
+### UpdateUserRequest 
+```
+{
+
+}
+```
+
 
 ## Delete User - `DELETE /users/:userId`
 
-
+## Request Email Change - `POST /users/:userId/email_change`
+## Confirm Email Change - `PUT /users/:userId/email_change`
 ## Request User Password Reset - `POST /users/:userId/password_reset`
 ## User Password Reset - `PUT /users/:userId/password_reset`
