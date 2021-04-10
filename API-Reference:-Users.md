@@ -10,6 +10,7 @@ interface User {
    questionDifficulties: QuestionDifficulty[];
    questionTypes: QuestionType[];
 }
+
 // TODO: Figure out Spring Security + oAuth data requirements
 ```
 
