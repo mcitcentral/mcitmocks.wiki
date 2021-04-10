@@ -1,4 +1,4 @@
 
 ## API Reference
-- ### (Users)[]
+- ### [Users]()
 - ### Interviews
