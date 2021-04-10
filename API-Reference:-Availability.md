@@ -9,7 +9,7 @@ interface Availability {
    id: uuid;
    userId: uuid;
    startTime: string; // ISO DateTime String in UTC
-   isMatched: boolean;
+   isAvailable: boolean;
 }
 ```
 
