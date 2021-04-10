@@ -9,6 +9,7 @@ interface Interview {
    primaryUserId: uuid; // Represents inviter
    secondaryUserId: uuid; // Represents invitee
    startTime: string; // ISO DateTime string in UTC (on the hour)
+   isConfirmed: boolean; 
    languages: CodingLanguage[] // Represents matched coding languages between the users
    questions: InterviewQuestion[];
    questionDifficulties: QuestionDifficulty[];
@@ -48,10 +49,11 @@ interface CreateInterviewRequest {
 }
 ```
 
-## Confirm Interview - `PUT /interview/:interviewId`
+## Confirm/Reject Interview Request - `PUT /interview/:interviewId`
 ```
 interface ConfirmInterviewRequest {
    interviewId: uuid;
+   isConfirmed: boolean;
 }
 ```
 
