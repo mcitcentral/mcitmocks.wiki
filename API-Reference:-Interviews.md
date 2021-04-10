@@ -19,6 +19,13 @@ interface Interview {
 // TODO: Other requirements for WebRTC, etc.
 ```
 
+### InterviewDetail 
+```
+interface InterviewDetail extends Interview {
+   primaryUser: InterviewUser;
+}
+```
+
 ### InterviewStatus
 ```
 enum InterviewStatus {
@@ -32,14 +39,13 @@ Authenticated request with optional query param for status
 ### GetInterviewResponse
 ```
 interface GetInterviewResponse {
-   interviews: [{
-      user: InterviewUser,
-      startTime: string; 
-   }]
+   interviewDetails: DetailedInterview[];
 }
 ```
 
 ## Create Interview - `POST /interviews`
+
+
 ### CreateInterviewRequest
 ```
 interface CreateInterviewRequest {
@@ -49,11 +55,27 @@ interface CreateInterviewRequest {
 }
 ```
 
+### CreateInterviewResponse
+```
+interface CreateInterviewResponse {
+   interviewDetails: DetailedInterview[];
+}
+```
+
 ## Confirm/Reject Interview Request - `PUT /interview/:interviewId`
+- Authenticated request
+- Returns the same response as GetInterviewResponse
+
+### ConfirmInterviewRequest
 ```
 interface ConfirmInterviewRequest {
    interviewId: uuid;
    isConfirmed: boolean;
 }
 ```
-
+### ConfirmInterviewResponse
+```
+interface ConfirmInterviewResponse {
+   interviewDetails: DetailedInterview[];
+}
+```
