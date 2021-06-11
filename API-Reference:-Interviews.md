@@ -68,7 +68,7 @@ interface CreateInterviewResponse {
 }
 ```
 
-## Confirm/Reject Interview Request - `PUT /interview/:interviewId`
+## Confirm/Reject Interview Request - `POST /interview/:interviewId`
 - Authenticated request
 - Returns the same response as `GetInterviewResponse`
 
